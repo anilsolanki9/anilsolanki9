@@ -1,7 +1,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=B6A2F7&width=435&lines=Hello+%2C+I+am+Anil+Solanki+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;Turning+ideas+into+code+%F0%9F%92%A1;Building+cool+things+for+the+web+%F0%9F%8C%90;Learning+MERN+Stack+%F0%9F%93%9A;Crafting+modern+web+experiences+%F0%9F%8E%A8;Coding+my+way+to+success+%F0%9F%92%BB%E2%9C%A8)](https://git.io/typing-svg)
 
 # 👨‍💻 About Me  
-🎓 I'm a **BCA Student (3rd Semester)** – Manipal University Jaipur  
+🎓 I'm a **BCA Student (5rd Semester)** – Manipal University Jaipur  
 🌱 Learning **Full Stack Web Development**, **DSA**, and **Generative AI**  
 💡 Passionate about building **creative modern websites & web solutions**  
 🚀 On a journey toward becoming a **MERN Stack Developer**  
